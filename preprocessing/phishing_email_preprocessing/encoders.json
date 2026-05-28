@@ -1,0 +1,9 @@
+{
+  "sender_domain": {
+    "bankverify.net": 0,
+    "company-secure.com": 1,
+    "gmail.com": 2,
+    "outlook.com": 3,
+    "paypal-alert.com": 4
+  }
+}

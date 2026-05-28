@@ -1,0 +1,42 @@
+{
+  "processed_shape": [
+    1500,
+    24
+  ],
+  "train_shape": [
+    1200,
+    24
+  ],
+  "test_shape": [
+    300,
+    24
+  ],
+  "columns": [
+    "has_link",
+    "has_attachment",
+    "urgency_score",
+    "spelling_errors",
+    "email_length_words",
+    "is_phishing",
+    "subject_length_chars",
+    "subject_word_count",
+    "kw_urgent",
+    "kw_verify",
+    "kw_verification",
+    "kw_suspend",
+    "kw_suspended",
+    "kw_password",
+    "kw_login",
+    "kw_reward",
+    "kw_account",
+    "kw_security",
+    "domain_freq",
+    "subject_freq",
+    "is_short_email",
+    "is_high_urgency",
+    "has_many_typos",
+    "sender_domain_encoded"
+  ],
+  "target_column": "is_phishing",
+  "random_state": 42
+}
